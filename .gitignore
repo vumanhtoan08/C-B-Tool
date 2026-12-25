@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-trang
+*.local
+.DS_Store
+# Kho mã này công khai: không bao giờ đưa file lương lên đây
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+sao-luu-*.json
