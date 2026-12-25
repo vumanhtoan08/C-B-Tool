@@ -31,6 +31,12 @@ npm run dev
 | `npm run build` | Dựng bản web tĩnh vào `dist/`, đặt lên máy chủ nào cũng được |
 | `npm run build:trang` | Gộp thành một file `dist-trang/index.html` để mở trên claude.ai |
 
+## Đưa lên GitHub Pages
+
+Mỗi lần nhánh `main` thay đổi, `.github/workflows/deploy.yml` tự kiểm thử, dựng và đưa lên https://vumanhtoan08.github.io/C-B-Tool/
+
+Cần bật một lần: vào Settings, Pages, mục Source chọn **GitHub Actions**. Trang này ai có link cũng mở được, nhưng không chứa dữ liệu lương: dữ liệu nằm trong trình duyệt của từng người.
+
 ## Dữ liệu nằm ở đâu
 
 - **Mở trên claude.ai:** trong vùng riêng của tài khoản, tự đồng bộ giữa các máy đăng nhập cùng tài khoản.
